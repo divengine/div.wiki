@@ -1,0 +1,56 @@
+Div is a template engine for PHP developed by the Eng. Rafa Rodriguez (rafacuba2015@gmail.com), that allows the separation of labor between the programmer and the designer. As the designer built templates with some specific tags, the programmer uses the template to replace these tags with the information. Div have a compact a descriptive syntax for template's designers.
+
+Of course, the replacement of tags is a basic functionality. More extensions of the substitutions exist, for example, replace repeatedly N times, replace conditionally, among others.
+
+The programmer creates an instance of a class with 2 parameters: the first is the designer's code or name of the file that he built, and the second is the information represented by an array, objects, or a combination of arrays and objects to replace the design's tags. The array's indexes, array's keys and object's properties must correspond with the design's tags.
+
+The designer work in text files and use various types of tags: simple replacements, lists, iterations, conditional parts, separating the design into different files, default replacements, and so on.
+
+The syntax of Div is very compact. If the programmer wants to do a cycle, the designer only needs to know a name for that cycle, and if he wants to hide a part of the GUI, the designer is only responsible for tag the part that will be hidden or displayed conditionally.
+
+For example, see the following code of Smarty and compare it with Div:
+
+Smarty:
+
+```
+{include file="header.tpl"}
+
+{foreach from = $products name = products}
+Product name: {$products.name}
+{if !$smarty.foreach.products.last},{/if}
+{/foreach}
+
+{include file="footer.tpl"}
+```
+
+Div:
+
+```
+{% header %}
+
+[$products]
+Product name: {$name}
+!$_is_last,$_is_last!
+[/$products]
+
+{% footer %}
+```
+Which is it more descriptive? Which is it easier of learning?
+
+Twig:
+```
+{% for user in users %}
+{{ user.name }}
+{% else %}
+No user have been found.
+{% endfor %}
+```
+
+Div:
+```
+[$users]
+{$name}
+@empty@
+No user have been found.
+[/$users]
+```
