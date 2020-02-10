@@ -1,4 +1,4 @@
-Div is a template engine for PHP developed by the Eng. Rafa Rodriguez (rafacuba2015@gmail.com), that allows the separation of labor between the programmer and the designer. As the designer built templates with some specific tags, the programmer uses the template to replace these tags with the information. Div have a compact a descriptive syntax for template's designers.
+Div is a template engine for PHP that allows the separation of labor between the programmer and the designer. As the designer built templates with some specific tags, the programmer uses the template to replace these tags with the information. Div have a compact a descriptive syntax for template's designers.
 
 Of course, the replacement of tags is a basic functionality. More extensions of the substitutions exist, for example, replace repeatedly N times, replace conditionally, among others.
 
