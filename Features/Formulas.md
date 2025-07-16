@@ -1,4 +1,4 @@
-To make calculations and other advantages. The formula is a valid PHP expression. See the [[Appendix A - Allowed PHP functions]]
+To make calculations and other advantages. The formula is a valid PHP expression. See the [[7.1 Appendix A - Allowed PHP functions]]
 
 **Syntax in templates**  
     
