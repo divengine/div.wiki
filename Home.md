@@ -1,1 +1,1 @@
-Documentation was moved to the `docs` folder in the repo.
+Documentation has been moved to the `docs` folder in this repository.
